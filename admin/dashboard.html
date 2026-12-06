@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="admin-dashboard" data-root="../" data-role="admin">
+<div id="nav"></div>
+<main class="wrap"><div class="admin"><div id="adminSide"></div><section style="min-width:0">
+<h2>Dashboard</h2>
+<div class="stats" id="stats"></div>
+<div class="card mt"><div class="panel-head"><h3>Recent orders</h3><a class="link" href="orders.html">View all <i data-i="arrow" data-s="15"></i></a></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr></thead><tbody id="recent"></tbody></table></div></div>
+<div class="card card-pad mt"><h3 class="mb-s">Quick actions</h3><div class="flex wrap-f gap"><a href="products.html" class="btn btn-primary">Manage products</a><a href="categories.html" class="btn btn-ghost">Manage categories</a><a href="orders.html" class="btn btn-ghost">Review orders</a></div></div>
+</section></div></main>
+<script src="../js/storage.js"></script><script src="../js/ui.js"></script><script src="../js/admin.js"></script>
+</body>
+</html>

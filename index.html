@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" data-root="">
+<div id="nav"></div>
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="pill"><i data-i="bolt" data-s="15"></i> New deals every day</span>
+    <h1>Everything you need, <em>delivered</em> to your door.</h1>
+    <p class="lead">Shop electronics, fashion, home essentials and more from one friendly marketplace. Pay on delivery and follow every order from checkout to your doorstep.</p>
+    <div class="btn-row"><a class="btn btn-primary btn-lg" href="shop.html">Start shopping <i data-i="arrow" data-s="18"></i></a><a class="btn btn-ghost btn-lg" href="#deals">See today&rsquo;s deals</a></div>
+    <ul class="trust"><li><i data-i="truck" data-s="17"></i> Free delivery over Rs. 5,000</li><li><i data-i="shield" data-s="17"></i> Cash on delivery</li><li><i data-i="undo" data-s="17"></i> 7-day returns</li></ul>
+  </div>
+  <div class="mosaic" id="mosaic"></div>
+</div></section>
+
+<section class="wrap sec"><div class="sec-head"><h2>Shop by category</h2><a class="link" href="shop.html">All products <i data-i="arrow" data-s="16"></i></a></div><div class="cats" id="catTiles"></div></section>
+
+<section class="wrap sec" id="deals"><div class="sec-head"><h2>Today&rsquo;s deals</h2><a class="link" href="shop.html?sort=deal">See more <i data-i="arrow" data-s="16"></i></a></div><div class="grid g-products g-4" id="dealGrid"></div></section>
+
+<section class="wrap sec"><div class="promos">
+  <div class="promo a"><h3>Sound that moves with you</h3><p>Studio and noise-cancelling headphones, ready to ship.</p><a class="btn btn-sun btn-sm" href="shop.html?q=headphones">Shop headphones</a><div id="promoImgA"></div></div>
+  <div class="promo b"><h3>Print your memories</h3><p>Instant cameras that develop photos in seconds.</p><a class="btn btn-dark btn-sm" href="shop.html?q=camera">Shop cameras</a><div id="promoImgB"></div></div>
+</div></section>
+
+<section class="wrap sec"><div class="sec-head"><h2>Picked for you</h2><a class="link" href="shop.html">Browse everything <i data-i="arrow" data-s="16"></i></a></div><div class="grid g-products g-4" id="pickGrid"></div></section>
+
+<section class="wrap sec"><div class="values">
+  <div class="value"><div class="vi"><i data-i="truck" data-s="22"></i></div><div><b>Fast delivery</b><span>Free over Rs. 5,000</span></div></div>
+  <div class="value"><div class="vi"><i data-i="wallet" data-s="22"></i></div><div><b>Cash on delivery</b><span>Pay when it arrives</span></div></div>
+  <div class="value"><div class="vi"><i data-i="undo" data-s="22"></i></div><div><b>Easy returns</b><span>7 days, no fuss</span></div></div>
+  <div class="value"><div class="vi"><i data-i="headset" data-s="22"></i></div><div><b>Friendly support</b><span>Mon–Sat, 10am–8pm</span></div></div>
+</div></section>
+
+<section class="wrap sec"><div class="cta"><h2 id="ctaTitle">Ready to find your next favourite thing?</h2><p id="ctaText">Create a free account to save your cart, check out faster and track every order.</p>
+  <a class="btn btn-sun btn-lg" href="signup.html" id="ctaSignup">Create account</a> <a class="btn btn-lg" style="color:#fff;border-color:#475569" href="shop.html">Browse shop</a></div></section>
+</main>
+<div id="foot"></div>
+<div class="modal modal-lg" id="productModal"><div class="modal-box"><div class="modal-head"><h3>Product details</h3><button class="icon-btn" data-close aria-label="Close"><i data-i="x" data-s="18"></i></button></div><div class="modal-body" id="pmBody"></div></div></div>
+<script src="js/storage.js"></script><script src="js/ui.js"></script><script src="js/catalog.js"></script><script src="js/home.js"></script>
+</body>
+</html>

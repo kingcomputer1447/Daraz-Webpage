@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop" data-root="">
+<div id="nav"></div>
+<div class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Shop</div><h1><span id="shopTitle">All products</span></h1></div></div><main class="wrap"><div class="shop-grid">
+  <aside class="card filters" id="filters">
+    <h6>Categories</h6><div id="catList"></div>
+    <h6 style="margin-top:1.2rem">Price (Rs.)</h6>
+    <div class="price-row"><input class="input" id="minP" type="number" min="0" placeholder="Min" aria-label="Minimum price"><span class="muted">–</span><input class="input" id="maxP" type="number" min="0" placeholder="Max" aria-label="Maximum price"></div>
+    <button class="btn btn-ghost btn-sm btn-block" style="margin-top:1rem" onclick="resetFilters()">Clear all filters</button>
+  </aside>
+  <section>
+    <div class="toolbar"><div><b id="count"></b></div>
+      <div class="tools"><button class="btn btn-ghost btn-sm filter-toggle" id="filterToggle"><i data-i="grid" data-s="16"></i> Filters</button>
+        <input class="input" id="searchIn" placeholder="Search products" aria-label="Search products" style="min-width:200px">
+        <select class="select" id="sortSel" aria-label="Sort products"><option value="featured">Featured</option><option value="deal">Biggest discount</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A to Z</option></select></div></div>
+    <div class="grid g-products" id="grid"></div>
+    <div class="center mt" id="moreWrap"></div>
+  </section>
+</div></main>
+<div id="foot"></div>
+<div class="modal modal-lg" id="productModal"><div class="modal-box"><div class="modal-head"><h3>Product details</h3><button class="icon-btn" data-close aria-label="Close"><i data-i="x" data-s="18"></i></button></div><div class="modal-body" id="pmBody"></div></div></div>
+<script src="js/storage.js"></script><script src="js/ui.js"></script><script src="js/catalog.js"></script><script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Categories · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="admin-categories" data-root="../" data-role="admin">
+<div id="nav"></div>
+<main class="wrap"><div class="admin"><div id="adminSide"></div><section style="min-width:0">
+<h2>Categories</h2>
+<div class="card"><div class="panel-head"><h3>All categories</h3><button class="btn btn-primary btn-sm" onclick="newCat()"><i data-i="plus" data-s="16"></i> Add category</button></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>ID</th><th>Name</th><th>Products</th><th></th></tr></thead><tbody id="catRows"></tbody></table></div></div>
+</section></div></main><div class="modal" id="catModal"><div class="modal-box"><div class="modal-head"><h3 id="catTitle">Add category</h3><button class="icon-btn" data-close aria-label="Close"><i data-i="x" data-s="18"></i></button></div>
+<div class="modal-body"><input type="hidden" id="catId"><label class="label" for="catNameIn">Category name</label><input id="catNameIn" class="input" placeholder="e.g. Home Decor"></div>
+<div class="modal-foot"><button class="btn btn-ghost" data-close>Cancel</button><button class="btn btn-primary" onclick="saveCat()">Save category</button></div></div></div>
+<script src="../js/storage.js"></script><script src="../js/ui.js"></script><script src="../js/admin.js"></script>
+</body>
+</html>

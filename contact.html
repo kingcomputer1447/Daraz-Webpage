@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact" data-root="">
+<div id="nav"></div>
+<main class="wrap"><div class="contact-grid">
+  <div><h1 style="font-size:2.2rem">Contact us</h1><p class="muted" style="margin-top:.6rem">Questions about an order or a product? Send a message and we will get back to you.</p>
+    <div class="card info-card"><div class="vi"><i data-i="mail" data-s="22"></i></div><div><b>hello@daraz.example</b><br><small class="muted">Replies within a day</small></div></div>
+    <div class="card info-card"><div class="vi"><i data-i="pin" data-s="22"></i></div><div><b>Lahore, Pakistan</b><br><small class="muted">Mon–Sat, 10am–8pm</small></div></div></div>
+  <form id="contactForm" class="card card-pad" novalidate>
+    <div class="field"><label class="label" for="cn">Your name</label><input id="cn" class="input"></div>
+    <div class="field"><label class="label" for="ce">Email address</label><input id="ce" type="email" class="input"></div>
+    <div class="field"><label class="label" for="cm">Message</label><textarea id="cm" rows="5" class="textarea"></textarea></div>
+    <button class="btn btn-primary btn-lg" type="submit">Send message</button></form>
+</div></main><div id="foot"></div>
+<script src="js/storage.js"></script><script src="js/ui.js"></script><script src="js/contact.js"></script>
+</body>
+</html>

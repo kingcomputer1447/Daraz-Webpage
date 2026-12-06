@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="admin-products" data-root="../" data-role="admin">
+<div id="nav"></div>
+<main class="wrap"><div class="admin"><div id="adminSide"></div><section style="min-width:0">
+<h2>Products</h2>
+<div class="card"><div class="panel-head"><div class="flex items-c gap wrap-f"><input id="prodSearch" class="input" style="width:240px" placeholder="Search products" oninput="prodLimit=50;renderProds()"><small class="muted" id="prodCount"></small></div>
+<button class="btn btn-primary btn-sm" onclick="newProd()"><i data-i="plus" data-s="16"></i> Add product</button></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Image</th><th>Product</th><th>Category</th><th>Price</th><th></th></tr></thead><tbody id="prodRows"></tbody></table></div><div class="center" id="prodMore"></div></div>
+</section></div></main><div class="modal" id="prodModal"><div class="modal-box"><div class="modal-head"><h3 id="prodTitle">Add product</h3><button class="icon-btn" data-close aria-label="Close"><i data-i="x" data-s="18"></i></button></div>
+<form id="prodForm" onsubmit="return false"><div class="modal-body"><input type="hidden" id="pId">
+<div class="field"><label class="label" for="pImg">Product image URL</label><input id="pImg" class="input" placeholder="https://..."></div>
+<div class="field"><label class="label" for="pTitle">Product title</label><input id="pTitle" class="input"></div>
+<div class="field"><label class="label" for="pDesc">Description</label><textarea id="pDesc" rows="3" class="textarea"></textarea></div>
+<div class="form-grid"><div class="field"><label class="label" for="pPrice">Price (Rs.)</label><input id="pPrice" type="number" min="1" class="input"></div>
+<div class="field"><label class="label" for="pWas">Original price (optional)</label><input id="pWas" type="number" min="1" class="input" placeholder="Shows a discount badge"></div>
+<div class="field full"><label class="label" for="pCat">Category</label><select id="pCat" class="select"></select></div></div></div>
+<div class="modal-foot"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button type="button" class="btn btn-primary" onclick="saveProd()">Save product</button></div></form></div></div>
+<script src="../js/storage.js"></script><script src="../js/ui.js"></script><script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · daraz</title>
+<script>try{var t=localStorage.getItem("daraz.theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout" data-root="" data-role="customer">
+<div id="nav"></div>
+<div class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</div><h1>Checkout</h1></div></div><main class="wrap sec"><div class="steps" id="steps"><div class="step done"><b>✓</b>Cart</div><hr><div class="step on"><b>2</b>Checkout</div><hr><div class="step "><b>3</b>Done</div></div>
+<div id="checkoutBox"><div class="two-col">
+  <form id="checkoutForm" class="card card-pad" novalidate>
+    <div id="formErr" class="alert" role="alert" hidden></div>
+    <h3 class="sec-title"><b>1</b> Contact details</h3>
+    <div class="form-grid">
+      <div class="field"><label class="label" for="cName">Full name</label><input id="cName" class="input" autocomplete="name"></div>
+      <div class="field"><label class="label" for="cPhone">Phone number</label><input id="cPhone" class="input" placeholder="03XX XXXXXXX" autocomplete="tel"></div>
+      <div class="field full"><label class="label" for="cEmail">Email address</label><input id="cEmail" type="email" class="input" autocomplete="email"></div>
+    </div>
+    <h3 class="sec-title" style="margin-top:.6rem"><b>2</b> Delivery address</h3>
+    <div class="form-grid">
+      <div class="field full"><label class="label" for="cAddr">Street address</label><textarea id="cAddr" rows="3" class="textarea" placeholder="House no., street, area"></textarea></div>
+      <div class="field"><label class="label" for="cCity">City</label><input id="cCity" class="input" placeholder="e.g. Lahore" autocomplete="address-level2"></div>
+    </div>
+    <h3 class="sec-title" style="margin-top:.6rem"><b>3</b> Payment</h3>
+    <div class="pay"><i data-i="wallet" data-s="26"></i><div><b>Cash on delivery</b><small>Pay in cash when your order arrives.</small></div></div>
+    <button class="btn btn-primary btn-lg btn-block" style="margin-top:1.5rem" type="submit"><i data-i="check" data-s="19"></i> Place order</button>
+    <a class="btn btn-ghost btn-block" style="margin-top:.5rem" href="cart.html">Back to cart</a>
+  </form>
+  <aside class="card card-pad sticky-sum"><h3 class="mb">Order summary</h3><div id="summary"></div></aside>
+</div></div></main>
+<div class="modal" id="doneModal" data-static><div class="modal-box"><div class="success-box">
+  <div class="big"><i data-i="check" data-s="38"></i></div><h2>Order placed!</h2><p class="muted">Thanks for shopping with daraz. Your order ID is</p>
+  <div class="oid" id="orderIdText"></div><p class="muted mb">We will review it shortly. Follow its progress any time under My orders.</p>
+  <a class="btn btn-primary" href="my-orders.html">Track my order</a> <a class="btn btn-ghost" href="index.html">Back to store</a></div></div></div>
+<div id="foot"></div>
+<script src="js/storage.js"></script><script src="js/ui.js"></script><script src="js/checkout.js"></script>
+</body>
+</html>
